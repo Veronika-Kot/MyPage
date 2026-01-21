@@ -6,11 +6,12 @@ import {MatMenuModule} from '@angular/material/menu';
 import {MatButtonModule} from '@angular/material/button';
 
 import { ScreenSizeService } from '../screen-size.service';
+import { RouterModule } from '@angular/router';
 
 @Component({
     selector: 'app-navigation',
     standalone: true,
-    imports: [NavigationItemComponent, MatButtonModule, MatMenuModule, MatIconModule],
+    imports: [NavigationItemComponent, MatButtonModule, MatMenuModule, MatIconModule, RouterModule],
     templateUrl: './navigation.component.html',
     styleUrl: './navigation.component.css'
 })
@@ -18,9 +19,9 @@ import { ScreenSizeService } from '../screen-size.service';
 
 export class NavigationComponent {
   buttons: NavItem[] = [
-    {id: 1, name: "About me", route: ""}, 
-    {id: 2, name: "Work Projects", route: ""},
-    {id: 3, name: "Contact", route: ""}
+    {id: 1, name: "About me", route: "/about"}, 
+    {id: 2, name: "Work Projects", route: "/home"},
+    {id: 3, name: "Contact", route: "/"}
   ];
 
   constructor(

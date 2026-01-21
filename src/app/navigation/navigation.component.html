@@ -7,7 +7,7 @@
         <mat-menu #menu="matMenu" >
             @for (item of buttons; track item.id) 
             {
-                <button mat-menu-item>{{ item.name }}</button>
+                <button mat-menu-item [routerLink]=item.route>{{ item.name }}</button>
             }
         </mat-menu>
     } @else
@@ -17,7 +17,7 @@
             <app-navigation-item
                 [id]="item.id"
                 [name]="item.name"
-                [route]="item.route">
+                [link]="item.route">
             </app-navigation-item>
         }
     }

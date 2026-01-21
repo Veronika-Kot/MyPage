@@ -1,10 +1,11 @@
 import { Component, Input } from '@angular/core';
 import { ScreenSizeService } from '../screen-size.service';
+import { RouterModule } from '@angular/router';
 
 @Component({
     selector: 'app-navigation-item',
     standalone: true,
-    imports: [],
+    imports: [RouterModule],
     templateUrl: './navigation-item.component.html',
     styleUrl: './navigation-item.component.css'
 })
@@ -12,7 +13,7 @@ import { ScreenSizeService } from '../screen-size.service';
 export class NavigationItemComponent {
   @Input() id: number;
   @Input() name: string;
-  @Input() route: string;
+  @Input() link: string;
 
   constructor(
       public screenSizeServer: ScreenSizeService)
