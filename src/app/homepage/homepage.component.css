@@ -1,0 +1,35 @@
+.banner {
+    background-color: #cccccc;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.banner-image{
+    width: auto;
+    height: 500px;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.intro {
+    font-family: 'Showclick';
+    color: #3365B2;
+}
+
+.salut {
+    margin-left: -40px;
+}
+
+h1 {
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 10px;
+}

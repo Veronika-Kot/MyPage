@@ -11,3 +11,10 @@ button.mat-mdc-menu-item
 {
     color: white !important;
 }
+
+@font-face {
+  font-family: 'Showclick'; 
+  src: url('assets/fonts/Showclick.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
