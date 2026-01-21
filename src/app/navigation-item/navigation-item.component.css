@@ -1,0 +1,29 @@
+button { 
+    margin-left: 6px;
+    margin-right: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+    background-color: black;
+    font-size: 22px;
+    border-width: 0px;
+    height: 100%;
+    white-space: nowrap;
+}
+
+.small {
+    font-size: 20px;
+    margin-left: 3px;
+    margin-right: 3px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+
+button:hover {
+    text-shadow: 1px 0 0 white;
+}
+
+button:active {
+    color: lightgray;
+}

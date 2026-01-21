@@ -1,0 +1,27 @@
+div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 100%;
+}
+
+app-navigation-item {
+    height: 100%;
+}
+
+button.icon-button {
+    color: white;
+}
+
+button.icon-button:active {
+    color: lightgray;
+}
+
+@use '@angular/material' as mat;
+
+:root {
+    @include mat.menu-overrides((
+        container-shape: 12px,
+        divider-color: red,
+    ));
+}

@@ -1,0 +1,13 @@
+body {
+    margin: 0px;
+}
+
+.mat-mdc-menu-panel
+{
+    background-color: black !important;
+}
+
+button.mat-mdc-menu-item
+{
+    color: white !important;
+}

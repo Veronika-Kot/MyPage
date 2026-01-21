@@ -1,0 +1,24 @@
+<div>
+    @if (this.screenSizeServer.isXSmallScreen)
+    {
+        <button matIconButton [matMenuTriggerFor]="menu" aria-label="Action menu" class="icon-button">
+            <mat-icon>menu</mat-icon>
+        </button>
+        <mat-menu #menu="matMenu" >
+            @for (item of buttons; track item.id) 
+            {
+                <button mat-menu-item>{{ item.name }}</button>
+            }
+        </mat-menu>
+    } @else
+    {
+        @for (item of buttons; track item.id) 
+        {
+            <app-navigation-item
+                [id]="item.id"
+                [name]="item.name"
+                [route]="item.route">
+            </app-navigation-item>
+        }
+    }
+</div>
