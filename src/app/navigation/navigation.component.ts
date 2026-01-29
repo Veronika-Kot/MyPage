@@ -1,11 +1,11 @@
-import { Component } from '@angular/core';
+import { Component, effect } from '@angular/core';
 import { NavigationItemComponent } from "../navigation-item/navigation-item.component";
 
 import {MatIconModule} from '@angular/material/icon';
 import {MatMenuModule} from '@angular/material/menu';
 import {MatButtonModule} from '@angular/material/button';
 
-import { ScreenSizeService } from '../screen-size.service';
+import { ScreenSizeService } from '../services/screen-size.service';
 import { RouterModule } from '@angular/router';
 
 @Component({
@@ -13,7 +13,7 @@ import { RouterModule } from '@angular/router';
     standalone: true,
     imports: [NavigationItemComponent, MatButtonModule, MatMenuModule, MatIconModule, RouterModule],
     templateUrl: './navigation.component.html',
-    styleUrl: './navigation.component.css'
+    styleUrl: './navigation.component.css',
 })
 
 
@@ -27,6 +27,11 @@ export class NavigationComponent {
   constructor(
     public screenSizeServer: ScreenSizeService)
   {
+
+    effect(() => {
+      console.log("Screen is small " + this.screenSizeServer.isSmallScreen())
+      }
+    )
   }
 }
 

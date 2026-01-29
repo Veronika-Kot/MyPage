@@ -1,3 +1,3 @@
-<button mat-button [routerLink]="link" [attr.class]="this.screenSizeServer.isSmallScreen ? 'small' : ''">
+<button mat-button [routerLink]="link" [attr.class]="this.screenSizeServer.isSmallScreen() ? 'small' : ''">
     <span class="label">{{ name }}</span>
 </button>

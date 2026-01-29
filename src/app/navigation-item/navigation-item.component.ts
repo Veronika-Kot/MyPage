@@ -1,5 +1,5 @@
 import { Component, Input } from '@angular/core';
-import { ScreenSizeService } from '../screen-size.service';
+import { ScreenSizeService } from '../services/screen-size.service';
 import { RouterModule } from '@angular/router';
 
 @Component({

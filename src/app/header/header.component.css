@@ -2,12 +2,14 @@ div {
     display: flex;
     flex-direction: row;
     align-items: center;
+
+    font-family: 'Arimo'
 }
 
 #header{
     width: auto;
     height: 64px;
-    background-color: black;
+    background-color: #020202;
     justify-content: space-between;
 }
 #favicon {

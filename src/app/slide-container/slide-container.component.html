@@ -1,0 +1,25 @@
+<div class="wrapper-outer">
+    <div class="nav-arrow"><mat-icon class="chevron">chevron_left</mat-icon></div>
+    <div class="wrapper-inner"> 
+        <div class="content"> 
+            @for (item of data; track item.id)
+            {
+                <app-slide-card [text]=item.content></app-slide-card>
+            }
+        </div>
+        <div class="nav-dots"> 
+            @for (item of data; track item.id)
+            {
+                @if (item.active)
+                {
+                    <mat-icon class="dot">circle_rounded</mat-icon>
+                }
+                @else
+                {
+                    <mat-icon class="dot">radio_button_unchecked</mat-icon>
+                }
+            }
+        </div>
+    </div>
+    <div class="nav-arrow"><mat-icon class="chevron">chevron_right</mat-icon></div>
+</div>

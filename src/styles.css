@@ -4,7 +4,7 @@ body {
 
 .mat-mdc-menu-panel
 {
-    background-color: black !important;
+     background-color: #020202 !important;
 }
 
 button.mat-mdc-menu-item
@@ -16,5 +16,19 @@ button.mat-mdc-menu-item
   font-family: 'Showclick'; 
   src: url('assets/fonts/Showclick.ttf') format('truetype');
   font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Arimo'; 
+  src: url('assets/fonts/Arimo-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Arimo";
+  src: url("assets/fonts/Arimo-Bold.ttf") format("truetype");
+  font-weight: bold;
   font-style: normal;
 }
