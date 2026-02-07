@@ -1,4 +1,5 @@
 import { Component, Input } from '@angular/core';
+import { ScreenSizeService } from '../services/screen-size.service';
 
 @Component({
   selector: 'app-slide-card',
@@ -9,4 +10,9 @@ import { Component, Input } from '@angular/core';
 })
 export class SlideCardComponent {
   @Input() text: string = "template"
+
+  constructor(
+    public screenSizeServer: ScreenSizeService)
+  {
+  }
 }

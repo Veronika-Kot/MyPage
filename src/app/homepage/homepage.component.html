@@ -9,5 +9,8 @@
         <h2>I am Veronika</h2>
     </div>
 </div>
-<app-slide-container></app-slide-container>
+<div [attr.class]="'main ' + this.screenSizeServer.getClass()" >
+    <app-slide-container [attr.class]="this.screenSizeServer.getClass()"></app-slide-container>
+    <div [attr.class]="'title ' + this.screenSizeServer.getClass()"><h3> | SOFTWARE ENGINEER | SDET | </h3></div>
+</div>
 

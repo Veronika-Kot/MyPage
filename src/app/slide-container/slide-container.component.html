@@ -1,7 +1,7 @@
 <div class="wrapper-outer">
-    <div class="nav-arrow"><mat-icon class="chevron">chevron_left</mat-icon></div>
+    <button [attr.class]="'nav-arrow ' + this.screenSizeServer.getClass()" (click)="prev()"><mat-icon class="chevron">chevron_left</mat-icon></button>
     <div class="wrapper-inner"> 
-        <div class="content"> 
+        <div class="content" [style.transform]="'translateX(' + (-currentIndex * 100) + '%)'"> 
             @for (item of data; track item.id)
             {
                 <app-slide-card [text]=item.content></app-slide-card>
@@ -16,10 +16,10 @@
                 }
                 @else
                 {
-                    <mat-icon class="dot">radio_button_unchecked</mat-icon>
+                    <mat-icon class="dot" (click)="goTo(item.id)">radio_button_unchecked</mat-icon>
                 }
             }
         </div>
     </div>
-    <div class="nav-arrow"><mat-icon class="chevron">chevron_right</mat-icon></div>
+    <button [attr.class]="'nav-arrow ' + this.screenSizeServer.getClass()" (click)="next()"><mat-icon class="chevron">chevron_right</mat-icon></button>
 </div>

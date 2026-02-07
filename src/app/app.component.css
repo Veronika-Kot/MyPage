@@ -1,0 +1,11 @@
+app-header
+{
+    position: fixed;
+    z-index: 999;
+    width: 100%;
+}
+
+#page-content
+{
+    padding-top: 64px;
+}

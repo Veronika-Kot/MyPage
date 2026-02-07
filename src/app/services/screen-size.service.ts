@@ -10,8 +10,8 @@ export class ScreenSizeService {
     breakpointObserver = inject(BreakpointObserver)
 
     private readonly xSmall = "(max-width: 600px)"
-    private readonly small = "(min-width: 601px) and (max-width: 860px)"
-    private readonly medium = "(min-width: 861px) and (max-width: 1050px)"
+    private readonly small = "(min-width: 601px) and (max-width: 900px)"
+    private readonly medium = "(min-width: 901px) and (max-width: 1050px)"
     private readonly large = "(min-width: 1051px)"
     
     screenWidth = toSignal(this.breakpointObserver.observe([this.xSmall, this.small, this.medium, this.large]),
@@ -24,4 +24,25 @@ export class ScreenSizeService {
     isLargeScreen = computed(() => this.screenWidth().breakpoints[this.large]);
 
     isXSmallScreenOrSmallScreen = computed(() => this.isXSmallScreen() || this.isSmallScreen());
+
+    getClass(): string
+    {
+      if (this.isXSmallScreen())
+      {
+        return 'xSmall'
+      }
+      if (this.isSmallScreen())
+      {
+        return 'small'
+      }
+      if (this.isMediumScreen())
+      {
+        return 'medium'
+      }
+      if (this.isLargeScreen())
+      {
+        return 'large'
+      }
+      return ''
+    }
 }
